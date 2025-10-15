@@ -1,0 +1,137 @@
+/* ===== CONTAINER ===== */
+.container {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 25px 30px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 0.8s ease;
+}
+
+/* ===== FORM HEADING ===== */
+.container h2 {
+  text-align: center;
+  color: #3f37b1;
+  font-size: 2rem;
+  margin-bottom: 25px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* ===== FORM INPUTS ===== */
+.form-control, .form-select {
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  padding: 10px 12px;
+  transition: all 0.3s ease;
+}
+
+.form-control:focus, .form-select:focus {
+  border-color: #3f37b1;
+  box-shadow: 0 0 8px rgba(63, 55, 177, 0.2);
+}
+
+/* ===== SUBMIT BUTTON ===== */
+.btn-success {
+  background-color: #3f37b1;
+  border-color: #3f37b1;
+  padding: 10px 25px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border-radius: 8px;
+}
+
+.btn-success:hover {
+  background-color: #6c63ff;
+  border-color: #6c63ff;
+}
+
+/* ===== TABLE STYLING ===== */
+.table {
+  width: 100%;
+  margin-top: 40px;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== TABLE HEADER ===== */
+.table thead {
+  background: linear-gradient(90deg, #3f37b1, #6c63ff);
+  color: #fff;
+  font-weight: 600;
+}
+
+.table th {
+  padding: 15px;
+  text-align: center;
+  letter-spacing: 0.5px;
+}
+
+/* ===== TABLE BODY ===== */
+.table td {
+  padding: 12px;
+  text-align: center;
+  color: #333;
+  font-weight: 500;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Alternate row color */
+.table tbody tr:nth-child(even) {
+  background-color: #f5f5ff;
+}
+
+/* Hover effect */
+.table tbody tr:hover {
+  background-color: #e0e0ff;
+  transform: scale(1.02);
+  transition: all 0.3s ease;
+}
+
+/* ===== ACTION BUTTONS ===== */
+.btn-danger, .btn-info {
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-danger:hover {
+  background-color: #d63333;
+  border-color: #d63333;
+}
+
+.btn-info:hover {
+  background-color: #17a2b8;
+  border-color: #17a2b8;
+  color: #fff;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 768px) {
+  .container {
+    padding: 20px;
+  }
+
+  .table th, .table td {
+    padding: 8px;
+    font-size: 14px;
+  }
+}
+
+/* ===== ANIMATION ===== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

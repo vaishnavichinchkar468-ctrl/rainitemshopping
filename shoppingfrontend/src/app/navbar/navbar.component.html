@@ -1,0 +1,57 @@
+<nav class="navbar navbar-expand-lg navbar-light" style="background-color:#3f37b1;">
+    <div class="container">
+        <!-- Brand with circular image -->
+        <a class="navbar-brand fw-bold d-flex align-items-center" routerLink="">
+
+            Rain Shop
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav" [ngSwitch]="userType">
+            <ul class="navbar-nav ms-auto" *ngSwitchCase="'guest'">
+                <li class="nav-item"><a class="nav-link fw-semibold" routerLink="">Home</a></li>
+
+
+                <li class="nav-item"><a class="nav-link fw-semibold" routerLink="/men">Men</a></li>
+
+                <li class="nav-item"><a class="nav-link fw-semibold" routerLink="/women">Women</a></li>
+                <li class="nav-item"><a class="nav-link fw-semibold" routerLink="/kids">Kids</a></li>
+                <li class="nav-item"><a class="nav-link fw-semibold" routerLink="/register">Register</a></li>
+
+                <li class="nav-item"><a class="nav-link fw-semibold" routerLink="/login">UserLogin</a></li>
+                <li class="nav-item"><a class="nav-link fw-semibold" routerLink="/adminlogin">AdminLogin</a></li>
+            </ul>
+
+
+            <ul class="navbar-nav ms-auto" *ngSwitchCase="'user'">
+                <li class="nav-item"><a class="nav-link fw-semibold" routerLink="">Home</a></li>
+
+
+                <li class="nav-item"><a class="nav-link fw-semibold" routerLink="/men">men</a></li>
+
+                <li class="nav-item"><a class="nav-link fw-semibold" routerLink="/women">Women</a></li>
+                <li class="nav-item"><a class="nav-link fw-semibold" routerLink="/kids">Kids</a></li>
+                <li class="nav-item"><a class="nav-link fw-semibold" routerLink="/cart">Mycart</a></li>
+                <li class="nav-item"><a class="nav-link fw-semibold" routerLink="/myorders">MyOrders</a></li>
+                <li class="nav-item"><a class="nav-link fw-semibold" (click)="logout()"
+                        style="cursor:pointer;">Logout</a></li>
+
+            </ul>
+
+
+
+            <ul class="navbar-nav ms-auto" *ngSwitchCase="'admin'">
+                <li class="nav-item"><a class="nav-link fw-semibold" routerLink="">Home</a></li>
+                <li class="nav-item"><a class="nav-link fw-semibold" routerLink="/viewreg">View Registration</a></li>
+                <li class="nav-item"><a class="nav-link fw-semibold" routerLink="/addproduct">Add product</a></li>
+                <li class="nav-item"><a class="nav-link fw-semibold" routerLink="/viewpro">View product</a></li>
+                <li class="nav-item"><a class="nav-link fw-semibold" (click)="alogout()"
+                        style="cursor:pointer;">Logout</a></li>
+
+            </ul>
+        </div>
+    </div>
+</nav>

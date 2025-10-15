@@ -1,0 +1,105 @@
+/* ===== PAGE CONTAINER ===== */
+div {
+  padding: 40px;
+  background: linear-gradient(135deg, #dbe6f6, #c5796d);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ===== HEADING ===== */
+h1.align-center {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #3f37b1;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 30px;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== TABLE WRAPPER (Glassmorphism effect) ===== */
+.table {
+  width: 90%;
+  max-width: 1100px;
+  border-collapse: collapse;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(8px);
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(63, 55, 177, 0.25);
+  animation: fadeIn 1s ease;
+}
+
+/* ===== TABLE HEADER ===== */
+.table thead {
+  background: linear-gradient(90deg, #3f37b1, #6c63ff);
+  color: white;
+  font-size: 1.1rem;
+}
+
+.table th {
+  padding: 16px;
+  font-weight: 600;
+  text-align: center;
+  letter-spacing: 0.5px;
+}
+
+/* ===== TABLE BODY ===== */
+.table td {
+  padding: 14px;
+  text-align: center;
+  color: #333;
+  font-weight: 500;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+/* Alternating row colors */
+.table tbody tr:nth-child(even) {
+  background-color: rgba(99, 89, 255, 0.08);
+}
+
+/* Hover effect */
+.table tbody tr {
+  transition: transform 0.2s ease, background-color 0.3s ease;
+}
+
+.table tbody tr:hover {
+  background-color: rgba(63, 55, 177, 0.15);
+  transform: scale(1.02);
+}
+
+/* ===== HIGHLIGHTED TEXT EFFECT ===== */
+.table tbody td:nth-child(2) {
+  font-weight: 600;
+  color: #3f37b1;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 768px) {
+  .table {
+    width: 100%;
+    font-size: 14px;
+  }
+
+  th, td {
+    padding: 10px;
+  }
+
+  h1.align-center {
+    font-size: 1.8rem;
+  }
+}
+
+/* ===== ANIMATION ===== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

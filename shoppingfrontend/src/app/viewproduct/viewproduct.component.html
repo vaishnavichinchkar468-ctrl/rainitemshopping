@@ -1,0 +1,34 @@
+<app-navbar></app-navbar>
+<div>
+<h1>View Product</h1>
+<table class="table">
+  <thead>
+    <tr>
+      <th scope="col">Product id</th>
+      <th scope="col">Product name</th>
+      <th scope="col">Category</th>
+      <th scope="col">Price</th>
+      <th scope="col">Quantity</th>
+      <th scope="col">Product image</th>
+    </tr>
+  </thead>
+ 
+   <tbody>
+    <tr *ngFor="let p of parr">
+      <td scope="col">{{p.pid}}</td>
+      <td scope="col">{{p.pname}}</td>
+      <td scope="col">{{p.category}}</td>
+      <td scope="col">{{p.price}}</td>
+      <td scope="col">{{p.quantity}}</td>
+      <td scope="col">{{p.image}}</td>
+      <td scope="col">
+        <a class="btn btn-danger" (click)="delproduct(p.pid)">Delete</a>
+      </td>
+      <td scope="col">
+        <a class="btn btn-info" (click)="updatepro(p.pid)">Edit</a>
+      </td>
+    </tr>
+    
+  </tbody>
+</table>
+</div>

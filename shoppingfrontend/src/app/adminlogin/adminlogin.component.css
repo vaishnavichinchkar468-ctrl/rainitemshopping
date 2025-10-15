@@ -1,0 +1,62 @@
+/* Login Container */
+.login-container {
+  width: 350px;
+  padding: 30px 40px;
+  background-color: #5f65e048;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+  margin-left: 35%;
+  margin-top: 10%;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Input Groups */
+.input-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+/* Labels */
+.input-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 6px;
+}
+
+/* Inputs */
+.input-group input {
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s ease-in-out;
+}
+
+.input-group input:focus {
+  border-color: #3b82f6; /* Blue border on focus */
+}
+
+/* Submit Button */
+.register-btn {
+  width: 100%;
+  padding: 10px;
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.register-btn:hover {
+  background-color: #2563eb;
+}
+
+/* Optional: Adjust body background for better contrast */
+body {
+  background-image: "assets/images/background.jpg";
+}

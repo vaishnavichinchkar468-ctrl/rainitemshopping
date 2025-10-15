@@ -1,0 +1,31 @@
+<app-navbar></app-navbar>
+<div>
+<h1 class="align-center">Registration</h1>
+<table class="table">
+  <thead>
+    <tr>
+      <th scope="col">Register id</th>
+      <th scope="col">Name</th>
+      <th scope="col">Address</th>
+      <th scope="col">City</th>
+      <th scope="col">Mobile </th>
+      <th scope="col">Gender </th>
+        <th scope="col">email</th>
+    
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let r of rarr">
+      <td scope="col">{{r.regid}}</td>
+      <td scope="col">{{r.name}}</td>
+      <td scope="col">{{r.address}}</td>
+      <td scope="col">{{r.city}}</td>
+      <td scope="col">{{r.mobile}}</td>
+      <td scope="col">{{r.gender}}</td>
+        <td scope="col">{{r.email}}</td>
+    </tr>
+    
+  </tbody>
+</table>
+
+</div>

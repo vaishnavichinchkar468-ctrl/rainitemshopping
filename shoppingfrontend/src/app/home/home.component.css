@@ -1,0 +1,349 @@
+
+
+
+
+body {
+  margin: 0;
+  background-color: #e6f3ff;
+  font-family: 'Poppins', sans-serif;
+}
+
+
+/* Prev/Next Buttons */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: rgba(255, 255, 255, 0.8);
+  border-radius: 50%;
+  padding: 15px;
+  transition: 0.4s ease;
+  filter: invert(1) hue-rotate(180deg);
+}
+
+.carousel-control-prev-icon:hover,
+.carousel-control-next-icon:hover {
+  background-color: #007bff;
+  box-shadow: 0 0 20px #007bff;
+}
+
+.visually-hidden {
+  display: none;
+}
+
+/* Welcome Section */
+/* 🌦 Welcome Section with Animated Shimmer Background */
+.welcome-section {
+  position: relative;
+  overflow: hidden;
+
+  background-image: 
+    linear-gradient(rgba(230, 243, 255, 0.85), rgba(179, 224, 255, 0.85)), 
+    url("https://img.freepik.com/free-photo/raindrops-window-blurred-city-lights_23-2148263230.jpg?w=740&q=80");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  text-align: center;
+  margin-top: 70px;
+  color: #004d99;
+  padding: 60px 20px;
+  border-radius: 40px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 6px 20px rgba(0, 123, 255, 0.3);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* ✨ Hover Animation */
+.welcome-section:hover {
+  transform: scale(1.02);
+  box-shadow: 0 10px 30px rgba(0, 123, 255, 0.4);
+}
+
+/* 🌈 Animated shimmer overlay */
+.welcome-section::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 200%;
+  height: 100%;
+  background: linear-gradient(120deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0.15) 50%, rgba(255,255,255,0.05) 100%);
+  animation: shimmer 5s linear infinite;
+  pointer-events: none;
+  border-radius: 40px;
+}
+
+/* Shimmer animation */
+@keyframes shimmer {
+  0% { transform: translateX(-50%); }
+  100% { transform: translateX(50%); }
+}
+
+/* 🩵 Heading */
+.welcome-section h1 {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  text-shadow: 1px 2px 4px rgba(0, 0, 102, 0.3);
+  position: relative;
+  z-index: 1;
+}
+
+/* 🪄 Paragraph */
+.welcome-section p {
+  font-size: 18px;
+  color: #002b5c;
+  margin-bottom: 25px;
+  position: relative;
+  z-index: 1;
+}
+
+
+/* Shop Button (as anchor tag) */
+.shop-btn {
+  display: inline-block;
+  text-decoration: none;
+  background: linear-gradient(135deg, #007bff, #0056b3);
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600;
+  padding: 12px 30px;
+  border-radius: 30px;
+  box-shadow: 0 4px 15px rgba(0, 123, 255, 0.4);
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+/* Hover + Glow Animation */
+.shop-btn:hover {
+  background: linear-gradient(135deg, #0056b3, #007bff);
+  box-shadow: 0 0 25px #66b2ff;
+  transform: scale(1.08);
+  color: #fff;
+  animation: pulseGlow 1s infinite;
+}
+
+/* Glow animation */
+@keyframes pulseGlow {
+  0% {
+    box-shadow: 0 0 10px #66b2ff;
+  }
+
+  50% {
+    box-shadow: 0 0 25px #007bff;
+  }
+
+  100% {
+    box-shadow: 0 0 10px #66b2ff;
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  #carouselExampleIndicators {
+    max-width: 95%;
+  }
+
+  .carousel-inner img {
+    height: 300px;
+  }
+}
+
+/*Category section*/
+.category-section {
+  text-align: center;
+  padding: 40px 20px;
+  background: linear-gradient(180deg, #e0f7fa, #b2ebf2);
+}
+
+.category-section h2 {
+  font-size: 2rem;
+  margin-bottom: 25px;
+  color: #006064;
+}
+
+.category-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.category-card {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+  width: 280px;
+}
+
+.category-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.category-card h3 {
+  padding: 15px;
+  color: #00796b;
+  font-weight: 600;
+}
+
+.category-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+}
+
+.category-card img {
+  width: 100%;
+  height: 300px; /* 👈 Adjust image height */
+  object-fit: cover; /* Keeps aspect ratio nice */
+}
+
+/*button category*/
+.category-buttons {
+  display: flex;
+  justify-content: center;   /* Center the buttons horizontally */
+  gap: 15px;                 /* Space between buttons */
+  margin: 20px 0;            /* Top and bottom margin */
+  flex-wrap: wrap;           /* Wrap on smaller screens */
+}
+
+.category-buttons .btn {
+  background-color: #4a90e2; /* Custom primary color */
+  color: #fff;
+  font-weight: 600;
+  padding: 10px 25px;
+  border-radius: 30px;       /* Rounded pill-shaped buttons */
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.category-buttons .btn:hover {
+  background-color: #357ab7;  /* Darker on hover */
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+.category-buttons .btn:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* 🌟 Individual Product Card */
+.product-card {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  width: 220px;
+  text-align: center;
+  padding: 15px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* 🖼️ Product Image */
+.product-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+/* 🏷️ Product Details */
+.product-card h3 {
+  font-size: 18px;
+  color: #0d47a1;
+  margin-bottom: 5px;
+}
+
+.product-card p {
+  color: #1565c0;
+  font-size: 14px;
+  margin: 3px 0;
+}
+
+/* ===== PRODUCT CARD FIXED HEIGHT ===== */
+.product-card {
+  background: #fff;
+  border-radius: 15px;
+  width: 220px;
+  height: 350px; /* fixed height */
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* space between image/content and button */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(63, 55, 177, 0.25);
+}
+
+/* ===== PRODUCT IMAGE ===== */
+.product-card img {
+  width: 100%;
+  height: 150px; /* slightly smaller to fit content */
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+/* ===== PRODUCT DETAILS ===== */
+.product-card h3 {
+  font-size: 1.1rem;
+  color: #3f37b1;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.product-card p {
+  color: #555;
+  margin: 2px 0;
+  font-size: 0.85rem;
+}
+
+/* ===== BUTTON AT BOTTOM ===== */
+.product-card button {
+  padding: 7px 12px;
+  background-color: #3f37b1;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.product-card button:hover {
+  background-color: #6c63ff;
+  transform: translateY(-2px);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .product-card {
+    width: 45%;
+    height: 330px;
+  }
+}
+
+@media (max-width: 480px) {
+  .product-card {
+    width: 90%;
+    height: auto; /* let it adjust on small screens */
+  }
+}

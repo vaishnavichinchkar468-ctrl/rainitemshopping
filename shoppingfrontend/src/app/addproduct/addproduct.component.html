@@ -1,0 +1,38 @@
+<app-navbar></app-navbar>
+
+<div class="container mt-4">
+  <h2>Add New Product</h2>
+  <form (ngSubmit)="submitdata()">
+    <div class="mb-3">
+      <label>Product Name</label>
+      <input type="text" [(ngModel)]="pro.pname" name="pname" class="form-control" required>
+    </div>
+
+    <div class="mb-3">
+      <label>Category</label>
+      <select [(ngModel)]="pro.category" name="category" class="form-select" required>
+        <option value="" disabled selected>Select category</option>
+        <option value="men">Men</option>
+        <option value="women">Women</option>
+        <option value="kids">Kids</option>
+      </select>
+    </div>
+
+    <div class="mb-3">
+      <label>Price</label>
+      <input type="number" [(ngModel)]="pro.price" name="price" class="form-control" required>
+    </div>
+
+    <div class="mb-3">
+      <label>Quantity</label>
+      <input type="number" [(ngModel)]="pro.quantity" name="quantity" class="form-control" required>
+    </div>
+
+    <div class="mb-3">
+      <label>Image URL</label>
+      <input type="text" [(ngModel)]="pro.image" name="image" class="form-control" required>
+    </div>
+
+    <button type="submit" class="btn btn-success">Add Product</button>
+  </form>
+</div>

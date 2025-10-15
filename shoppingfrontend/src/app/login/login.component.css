@@ -1,0 +1,118 @@
+/* Login Container */
+.login-container {
+  width: 350px;
+  padding: 30px 40px;
+  background-color: #5f65e048;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+  margin-left: 35%;
+  margin-top: 10%;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Input Groups */
+.input-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+/* Labels */
+.input-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 6px;
+}
+
+/* Inputs */
+.input-group input {
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s ease-in-out;
+}
+
+.input-group input:focus {
+  border-color: #3b82f6; /* Blue border on focus */
+}
+
+/* Submit Button */
+.register-btn {
+  width: 100%;
+  padding: 10px;
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.register-btn:hover {
+  background-color: #2563eb;
+}
+
+/* Optional: Adjust body background for better contrast */
+body {
+  background-image: "assets/images/background.jpg";
+}
+
+/* 🌟 Individual Product Card */
+.product-card {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  width: 220px;
+  text-align: center;
+  padding: 15px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* 🖼️ Product Image */
+.product-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+/* 🏷️ Product Details */
+.product-card h3 {
+  font-size: 18px;
+  color: #0d47a1;
+  margin-bottom: 5px;
+}
+
+.product-card p {
+  color: #1565c0;
+  font-size: 14px;
+  margin: 3px 0;
+}
+
+/* 🛒 Add to Cart Button */
+.product-card button {
+  background: #1565c0;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  margin-top: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s ease;
+}
+
+.product-card button:hover {
+  background: #0d47a1;
+}

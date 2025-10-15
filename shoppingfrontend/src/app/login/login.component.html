@@ -1,0 +1,16 @@
+<div class="login-container" style="margin-left: 35%;margin-top: 10%;">
+  <h1 class="align-center">Login</h1>
+  <form (ngSubmit)="onSubmit()">
+    <div class="input-group">
+      <label for="semail">Email</label>
+      <input type="email" name="semail" id="semail" required [(ngModel)]="reg.email">
+    </div>
+
+    <div class="input-group">
+      <label for="password">Password</label>
+      <input type="password" name="password" id="password" required [(ngModel)]="reg.password">
+    </div>
+
+    <button type="submit" class="register-btn">Login</button>
+  </form>
+</div>

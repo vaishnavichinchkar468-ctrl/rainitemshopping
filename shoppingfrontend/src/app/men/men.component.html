@@ -1,0 +1,45 @@
+<app-navbar></app-navbar>
+
+<!-- 💧 Hero Section with Banner Image -->
+<section class="hero">
+  <div class="banner">
+    <img src="assets/images/ban0.webp" alt="Women's Rainy Collection Banner">
+
+  </div>
+</section>
+
+<!-- 💧 Hero Section -->
+<section class="hero" style="color: blue;">
+  <h1 style="color: blue;">Men's Rainy Collection</h1>
+  <p style="color: blue;">Stay strong, dry, and stylish this monsoon!</p>
+</section>
+
+<!-- Category -->
+
+<div class="category-buttons">
+  <a class="btn btn-primary" (click)="showcat('Umbrella')">Umbrella</a>
+  <a class="btn btn-primary" (click)="showcat('Raincoate')">Raincoates</a>
+  <a class="btn btn-primary" (click)="showcat('Boots')">Boots</a>
+</div>
+
+
+<!-- Product card -->
+
+<div class="row justify-content-evenly">
+  <div class="product-card" *ngFor="let p of parr">
+    <img src="{{p.image}}" alt="Raincoat">
+    <h3>{{p.pname}}</h3>
+    <p>{{p.category}}</p>
+    <p>{{p.price}}</p>
+    <p>{{p.quantity}}</p>
+    <button (click)="addToCart(p)" *ngIf="email!=null">Add to Cart</button>
+  </div>
+
+</div>
+
+
+
+<!-- 🌧️ Footer -->
+<footer>
+  <p>© 2025 RainyStyle | Stay Cool, Stay Dry ☔</p>
+</footer>
